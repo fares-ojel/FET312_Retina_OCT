@@ -1,0 +1,15 @@
+tur,deney,w,bn,dropout,wd,aug,es,lr,bs,parametre,donem,en_iyi_donem,val_macro_f1,sure_sn
+ablation,1 Temel CNN,32,False,0.0,0.0,False,False,0.001,64,388868,10,9,0.7825291428225392,50
+ablation,2 +BatchNorm,32,True,0.0,0.0,False,False,0.001,64,389348,10,8,0.5783450629432422,61
+ablation,3 +Dropout,32,True,0.3,0.0,False,False,0.001,64,389348,10,8,0.7211488624081401,64
+ablation,4 +WeightDecay,32,True,0.3,0.0001,False,False,0.001,64,389348,10,8,0.7348875162820274,64
+ablation,5 +Artırma,32,True,0.3,0.0001,True,False,0.001,64,389348,10,10,0.5841029652955274,68
+ablation,6 +ErkenDurdurma,32,True,0.3,0.0001,True,True,0.001,64,389348,7,3,0.5710219784903406,47
+rastgele arama,arama-1,32,False,0.0,0.0,False,True,0.0003,64,388868,10,6,0.5947673702299768,53
+rastgele arama,arama-2,24,False,0.0,0.0,False,True,0.003,32,219076,10,10,0.7820686522160027,42
+rastgele arama,arama-3,32,False,0.4,0.0,False,True,0.003,128,388868,10,8,0.6625537658552726,53
+rastgele arama,arama-4,48,False,0.4,0.0,False,True,0.001,64,873604,10,9,0.7699221053427161,102
+rastgele arama,arama-5,32,False,0.4,0.0,False,True,0.001,64,388868,10,10,0.7489368740145033,52
+rastgele arama,arama-6,48,False,0.0,0.0,False,True,0.003,128,873604,5,1,0.16255989048596853,46
+rastgele arama,arama-7,32,False,0.0,0.0,False,True,0.001,128,388868,10,10,0.6680695529388649,54
+rastgele arama,arama-8,48,False,0.0,0.0,False,True,0.0003,128,873604,10,9,0.5889780064522674,99

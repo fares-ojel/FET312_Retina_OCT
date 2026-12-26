@@ -1,0 +1,14 @@
+# Bölüm 0-3 şu sürümlerle çalıştırıldı: Python 3.12.3, numpy 2.5.4, pandas 3.0.6,
+# scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2, Pillow 13.0.0.
+# torch/torchvision hazırlık ortamında yoktu; alt sınırlar kodun kullandığı API'lere göredir.
+# Kesin sürümler eğitim çalıştırmasında outputs/ortam.json dosyasına yazılır.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.7
+seaborn>=0.13
+Pillow>=10.0
+jupyter>=1.0
+nbconvert>=7.0

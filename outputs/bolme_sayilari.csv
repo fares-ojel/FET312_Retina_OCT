@@ -1,0 +1,6 @@
+class_name,train,val,test
+CNV,615,144,132
+DME,823,177,177
+DRUSEN,884,190,190
+Healthy,2212,475,474
+TOPLAM,4534,986,973
